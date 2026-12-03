@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
     projectMenuSelection.id = 'projectMenuSelection';
     projectMenuSelection.innerHTML = `
         <div class="project-selection-container">
-            <button class="menu-btn btn-projets" id="selectGdProgBtn" style="font-size: 2.5rem; padding: 20px 0;">GD & PROG</button>
+            <button class="menu-btn btn-projets" id="selectGdProgBtn" style="font-size: 2.5rem; padding: 20px 0;">Tech GD</button>
             <button class="menu-btn btn-projets" id="selectLdBtn" style="font-size: 2.5rem; padding: 20px 0;">LEVEL DESIGN</button>
             <button class="menu-btn btn-projets" id="selectDocsBtn" style="font-size: 2.5rem; padding: 20px 0;">DOCUMENTS</button>
             <button class="back-menu-btn" id="backToMainFromSelectBtn" style="margin-top: 15px; width: 100%; text-align: center; background: rgba(140, 30, 255, 0.3); border: 2px solid #00f0ff; color: #00f0ff; font-family: 'Orbitron', sans-serif; padding: 10px 24px; border-radius: 8px; font-weight: 700;">← RETOUR</button>
